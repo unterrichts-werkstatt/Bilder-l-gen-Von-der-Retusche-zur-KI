@@ -1,1 +1,1 @@
-# Bilder-l-gen-Von-der-Retusche-zur-KI
+# Bilder-luegen-Von-der-Retusche-zur-KI
